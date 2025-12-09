@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.env
+.venv
+env/
+ENV/
+
+# Playwright Debug
+debug_*.png
+debug_*.html
+
+# IDEs
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Jupyter Notebooks
+bariables.ipynb
+
+# Example Directories (if you don't want to upload the scrapfly examples)
+# Example/

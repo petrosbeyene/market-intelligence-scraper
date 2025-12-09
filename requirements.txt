@@ -1,0 +1,11 @@
+greenlet==3.2.5
+numpy==2.0.2
+pandas==2.3.3
+playwright==1.59.0
+playwright-stealth==2.0.3
+pyee==13.0.1
+python-dateutil==2.9.0.post0
+pytz==2026.2
+six==1.17.0
+typing_extensions==4.15.0
+tzdata==2026.2
